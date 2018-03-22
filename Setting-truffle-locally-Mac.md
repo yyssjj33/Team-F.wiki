@@ -18,4 +18,4 @@
 9. truffle compile
 10. truffle migrate
 11. 打开新窗口运行ganache-cli
-12. 会原窗口运行npm run start
+12. 回原窗口运行npm run start
